@@ -49,17 +49,17 @@
 
   <main id="main" class="wrap">
     <h1>InkCore privacy policy</h1>
-    <p class="meta">Last updated and effective: 2026-11-26 (first published 2026-11-24). Applies to the InkCore app for Android (package <code>app.inkcore.notation</code>) and to this website.</p>
+    <p class="meta">Last updated and effective: 2026-11-26 (first published 2026-11-24). Applies to the InkCore app for Android (package <code>app.inkcore.notation</code>), for Windows (Microsoft Store) and for Linux (Snap Store), and to this website. Where the versions differ, this page says so.</p>
     <p>Using InkCore is also covered by our <a href="terms.html">Terms of use</a>.</p>
 
     <div class="card">
       <h2 style="margin-top:0">In short</h2>
       <ul>
         <li>InkCore does not send your scores, recordings or handwriting to us or to any server we run.</li>
-        <li>There are no InkCore accounts, no ads and no analytics in the app. If you turn on cloud sync, you sign in with your own Google or Dropbox account.</li>
+        <li>There are no InkCore accounts, no ads and no analytics in the app. If you turn on cloud sync (Android only for now), you sign in with your own Google or Dropbox account.</li>
         <li>Your scores and settings are stored on your device. They leave it only when you choose: by exporting, sharing, printing, syncing to another device on your Wi-Fi, or syncing with your own Google Drive or Dropbox.</li>
         <li>Syncing over Wi-Fi between your devices is encrypted. The first time two devices pair, you type a code, compare a short match code on both screens and confirm on the receiving device.</li>
-        <li>Google handles purchases and Android may back up app data to your Google account. Details below.</li>
+        <li>On Android, Google handles purchases and Android may back up app data to your Google account. On Windows and Linux, InkCore is free with no purchases, and it uses the network only for Wi-Fi sync between your devices. Details below.</li>
       </ul>
     </div>
 
@@ -67,19 +67,21 @@
     <p>InkCore is published by Daniel Mezynski (&ldquo;we&rdquo;). You can reach us at <a href="mailto:dan@mezyn.ski">dan@mezyn.ski</a> for any privacy question or request.</p>
 
     <h2 id="stays">What stays on your device</h2>
-    <p>Everything you create or open in InkCore is kept in the app&rsquo;s private storage on your device: scores, drafts, setlists, collections, saved versions, the &ldquo;Recently deleted&rdquo; folder, PDF charts you added, your settings, and a small practice history. The app does not upload any of it unless you turn on Google Drive or Dropbox sync (below). It connects to no server of ours, because we do not run one for the app.</p>
+    <p>Everything you create or open in InkCore is kept in the app&rsquo;s private storage on your device: scores, drafts, setlists, collections, saved versions, the &ldquo;Recently deleted&rdquo; folder, PDF charts you added, your settings, and a small practice history. On Windows and Linux this is a folder in your user account&rsquo;s app data: <code>%APPDATA%\InkCore\InkCore</code> on Windows (the Microsoft Store version keeps it in the app&rsquo;s own package storage) and <code>~/snap/inkcore/common</code> in the Linux Snap Store version. As with any program on a computer, other programs running under your user account can read that folder. The app does not upload any of it unless you turn on Google Drive or Dropbox sync (below). It connects to no server of ours, because we do not run one for the app.</p>
     <p>Android requires an &ldquo;internet&rdquo; permission for an app to use any network connection at all, including the Wi-Fi sync described below. InkCore declares that permission for that reason. The app connects to the internet only for Google Play purchases (see &ldquo;Purchases&rdquo;) and, if you turn one on, cloud sync (see &ldquo;Google Drive sync&rdquo; and &ldquo;Dropbox sync&rdquo;). Purchases and Google Drive sync connect only to Google; Dropbox sync connects only to Dropbox.</p>
+    <p id="desktop-network">On Windows and Linux, InkCore has no purchases and no cloud sync, and it uses the network only for the Wi-Fi sync between your own devices described below. Help pages and other links open in your web browser.</p>
+    <p id="stores"><em>Where you got InkCore.</em> Google Play, the Microsoft Store and the Snap Store (run by Canonical) handle downloading and updating InkCore and keep their own records of that under their own privacy policies. They give us only aggregate statistics, such as the number of installs by country, from which we cannot identify you.</p>
 
     <h2 id="samples">Handwriting samples</h2>
     <p>InkCore has two optional tools that save your pen strokes on your device. Both are local only.</p>
     <ul>
-      <li><strong>&ldquo;Save handwriting samples on this device&rdquo;</strong> in the pen settings (the switch reads &ldquo;Stop saving handwriting samples&rdquo; while it is on). It is off by default and the app asks you to confirm before it is turned on. While on, the notes and rests you write in Pen mode are saved to a file on your device: the raw pen strokes (position, pressure, tilt and timing), what the recognizer decided they were, and, when you correct a reading, what you chose instead. Each record also notes the operating system (&ldquo;android&rdquo;) and the time.</li>
+      <li><strong>&ldquo;Save handwriting samples on this device&rdquo;</strong> in the pen settings (the switch reads &ldquo;Stop saving handwriting samples&rdquo; while it is on). It is off by default and the app asks you to confirm before it is turned on. While on, the notes and rests you write in Pen mode are saved to a file on your device: the raw pen strokes (position, pressure, tilt and timing), what the recognizer decided they were, and, when you correct a reading, what you chose instead. Each record also notes the operating system (&ldquo;android&rdquo;, &ldquo;windows&rdquo; or &ldquo;linux&rdquo;) and the time.</li>
       <li><strong>&ldquo;Record ink samples&rdquo;</strong>, a screen where you write prompted symbols. It asks for your name or initials, which is stored with the samples and used in the exported file name.</li>
     </ul>
-    <p>Nothing is uploaded. The samples leave your device only if you open the pen settings (or the record screen), choose export, and then pick where the file goes (the Android share sheet or &ldquo;Save as a file&rdquo;). If you send an exported file to us, for example by email, we receive that file and your email address. Turning the switch off stops new samples but does not delete the file; use &ldquo;Delete samples&rdquo; in the pen settings to remove it.</p>
+    <p>Nothing is uploaded. The samples leave your device only if you open the pen settings (or the record screen), choose export, and then pick where the file goes (the Android share sheet or &ldquo;Save as a file&rdquo;; on Windows and Linux, a save dialog). If you send an exported file to us, for example by email, we receive that file and your email address. Turning the switch off stops new samples but does not delete the file; use &ldquo;Delete samples&rdquo; in the pen settings to remove it.</p>
 
     <h2 id="mic">Microphone</h2>
-    <p>The microphone is used only by &ldquo;Record or sing a melody&rdquo;, which turns a one-line melody into notation. Android asks for microphone permission when you first start a recording, after the app explains why. The app listens only while you are recording, up to five minutes per take. The recording is held in the device&rsquo;s memory so you can play it back and transcribe it. It is written to a file only if you tap &ldquo;Save as .wav&rdquo;, and that file stays in InkCore&rsquo;s private storage on your device. Audio is never uploaded by the app. You can withdraw the permission at any time in Android settings.</p>
+    <p>The microphone is used only by &ldquo;Record or sing a melody&rdquo;, which turns a one-line melody into notation. Android asks for microphone permission when you first start a recording, after the app explains why. The app listens only while you are recording, up to five minutes per take. The recording is held in the device&rsquo;s memory so you can play it back and transcribe it. It is written to a file only if you tap &ldquo;Save as .wav&rdquo;, and that file stays in InkCore&rsquo;s private storage on your device. Audio is never uploaded by the app. You can withdraw the permission at any time in Android settings. On Windows, Windows asks the first time InkCore records, and you can change that later in Settings &rsaquo; Privacy &amp; security &rsaquo; Microphone. In the Linux Snap Store version, recording works only after the snap&rsquo;s <code>audio-record</code> permission is connected (in your software centre&rsquo;s permissions for InkCore, or with <code>snap connect inkcore:audio-record</code>), and you can disconnect it at any time.</p>
 
     <h2 id="wifi">Syncing over your Wi-Fi</h2>
     <p>InkCore has two features that connect your tablet to other devices on the same local network. They send data directly between devices, not through us. Neither is active unless you switch it on.</p>
@@ -89,10 +91,10 @@
     </ul>
     <p><strong>These connections are encrypted.</strong> Library sync and reader sharing encrypt everything they send between the two devices, using the Noise protocol framework (X25519, AES-256-GCM and SHA-256), so someone watching traffic on your Wi-Fi network cannot read your scores or anything else that is synced. The code is never sent over the network: a device that types the wrong code simply cannot connect, and repeated wrong codes lock it out for a few minutes.</p>
     <p>One limit: the code has only six digits. Someone who controls your network at the very moment two devices pair for the first time could, in principle, try every code fast enough to place themselves between the two devices. The match code reveals this: both screens should show the same four characters, and if they differ, tap Decline (for reader sharing, stop sharing and remove that reader under Trusted devices). Devices that have paired before reconnect with keys they exchanged at pairing, which the code does not affect. Pair new devices on a network you trust. Versions of InkCore from before this encryption cannot sync with newer versions; update both devices.</p>
-    <p id="trusted"><em>Trusted devices.</em> When you accept a first pairing, each device remembers the other one (its sync key, its name and when they last connected) so they can sync again without the code. The receiving device still asks you to Accept unless you ticked &ldquo;Always allow this device&rdquo;. This list and each device&rsquo;s own sync key are kept only on the device, in Android&rsquo;s encrypted storage. They are never sent to us and are left out of Android backup, so a restored or new device pairs again. To stop a device from reconnecting without the code, open &ldquo;Trusted devices&rdquo; (on the Sync library screen, or in Settings under Library sync) and tap Remove, or Remove all. Rename gives a device a name that only your device sees. Removing a device does not delete anything from your library.</p>
+    <p id="trusted"><em>Trusted devices.</em> When you accept a first pairing, each device remembers the other one (its sync key, its name and when they last connected) so they can sync again without the code. The receiving device still asks you to Accept unless you ticked &ldquo;Always allow this device&rdquo;. This list and each device&rsquo;s own sync key are kept only on the device, in Android&rsquo;s encrypted storage. On Windows they are encrypted by Windows for your user account; on Linux they are kept in your desktop&rsquo;s keyring (for example GNOME Keyring or KWallet). They are never sent to us and are left out of Android backup, so a restored or new device pairs again. To stop a device from reconnecting without the code, open &ldquo;Trusted devices&rdquo; (on the Sync library screen, or in Settings under Library sync) and tap Remove, or Remove all. Rename gives a device a name that only your device sees. Removing a device does not delete anything from your library.</p>
     <p>A reader that joins with the join code is remembered the same way, in the same list: it rejoins without the code and without any prompt on the sharing device, and the two devices can also start a library sync without the code (the receiving device still asks you to Accept). Readers are removed from Trusted devices in the same way.</p>
-    <p id="reader-charts"><em>Charts a reader keeps.</em> A reader keeps the charts of the set it was sent in a hidden folder in InkCore&rsquo;s private storage, so it can show any song in the set at once, even if the connection drops. They are not added to your library, and library sync, Google Drive sync and Dropbox sync do not see them. They stay until the sharing device shares a different set; then every chart that is not in the new set is deleted. If a song is changed during the set, the earlier version is also kept until then, and if those earlier versions take more than 1 GB, the oldest are deleted first. A chart that was still arriving when the connection dropped is deleted. To keep a score for good, tap &ldquo;Keep in library&rdquo;: that copy is yours and is handled like any other score. To remove the kept set sooner, clear InkCore&rsquo;s storage in Android settings or uninstall the app; both also delete your own library, so export or sync it first.</p>
-    <p id="wifi-visible"><em>What other devices on your Wi-Fi can see.</em> While a device is discoverable, other devices on the same network can see its name and the short fingerprint of its sync key. The fingerprint stays the same, so they can recognise the device from one session to the next, even if you rename it. It is not your name, your phone number or an Android identifier, and it is never sent to us. While sharing to readers, the device announces the same name and fingerprint. Nothing is announced while discoverable and sharing are off.</p>
+    <p id="reader-charts"><em>Charts a reader keeps.</em> A reader keeps the charts of the set it was sent in a hidden folder in InkCore&rsquo;s private storage, so it can show any song in the set at once, even if the connection drops. They are not added to your library, and library sync, Google Drive sync and Dropbox sync do not see them. They stay until the sharing device shares a different set; then every chart that is not in the new set is deleted. If a song is changed during the set, the earlier version is also kept until then, and if those earlier versions take more than 1 GB, the oldest are deleted first. A chart that was still arriving when the connection dropped is deleted. To keep a score for good, tap &ldquo;Keep in library&rdquo;: that copy is yours and is handled like any other score. To remove the kept set sooner, clear InkCore&rsquo;s storage in Android settings or uninstall the app (on Windows or Linux, uninstall it); both also delete your own library, so export or sync it first.</p>
+    <p id="wifi-visible"><em>What other devices on your Wi-Fi can see.</em> While a device is discoverable, other devices on the same network can see its name and the short fingerprint of its sync key. The fingerprint stays the same, so they can recognise the device from one session to the next, even if you rename it. It is not your name, your phone number or an Android or other device identifier, and it is never sent to us. While sharing to readers, the device announces the same name and fingerprint. Nothing is announced while discoverable and sharing are off.</p>
 
     <h2 id="drive">Google Drive sync</h2>
     <p>Google Drive sync keeps your InkCore library in step across your devices by storing it in your own Google Drive. It is available in the Android app, is off until you turn it on, and you can turn it off or disconnect at any time. InkCore syncs with one cloud service at a time: in the app&rsquo;s Cloud sync setting you choose Off, Google Drive or Dropbox (see <a href="#dropbox">&ldquo;Dropbox sync&rdquo;</a>).</p>
@@ -114,28 +116,31 @@
     <p><em>Who is responsible.</em> We, the developer of InkCore, are responsible for the privacy, security and integrity of the data InkCore accesses in your Dropbox, as this policy describes. InkCore uses that data only to provide the sync you see in the app and only as you instruct it in the app&rsquo;s settings; we do not sell, share or use it for anything else, and we never receive it.</p>
 
     <h2 id="files">Files you open, export, share and print</h2>
-    <p>You can import scores and other files (MusicXML, MIDI, PDF, photos, InkCore files) using Android&rsquo;s file picker, by sharing a file to InkCore, or by choosing &ldquo;Open with InkCore&rdquo;. You can export scores, parts, PDFs and library backups using &ldquo;Save as&rdquo;, the Android share sheet, or Android&rsquo;s print dialog. When you export, share or print, InkCore hands the file to the app, folder or print service you pick. From that point the file is handled by that app or service under its own privacy policy, not ours. We do not see what you choose.</p>
+    <p>You can import scores and other files (MusicXML, MIDI, PDF, photos, InkCore files) using Android&rsquo;s file picker, by sharing a file to InkCore, or by choosing &ldquo;Open with InkCore&rdquo;. You can export scores, parts, PDFs and library backups using &ldquo;Save as&rdquo;, the Android share sheet, or Android&rsquo;s print dialog. On Windows and Linux you open files with the system&rsquo;s file dialog or by dragging them onto the InkCore window, and you export and print with the system&rsquo;s save and print dialogs. When you export, share or print, InkCore hands the file to the app, folder or print service you pick. From that point the file is handled by that app or service under its own privacy policy, not ours. We do not see what you choose.</p>
 
     <h2 id="logs">Diagnostic and crash logs</h2>
-    <p>InkCore keeps two kinds of log on your device, in its private storage. A crash log records unexpected errors and where in the program they happened. A diagnostic log records what happened in the app during recent sessions: app version, Android version, language and screen size, the screens and menu items you used, messages shown on screen, error messages, and the names of scores you saved, deleted or imported. The logs do not contain the contents of your scores. They are not sent anywhere. They leave your device only if you share them yourself, for example when we ask you to for a bug report. Because they can contain score names, read them before sending.</p>
+    <p>InkCore keeps two kinds of log on your device, in its private storage. A crash log records unexpected errors and where in the program they happened. A diagnostic log records what happened in the app during recent sessions: app version, operating system and its version (Android, Windows or Linux), language and screen size, the screens and menu items you used, messages shown on screen, error messages, and the names of scores you saved, deleted or imported. The logs do not contain the contents of your scores. They are not sent anywhere. They leave your device only if you share them yourself, for example when we ask you to for a bug report. Because they can contain score names, read them before sending.</p>
 
     <h2 id="purchases">Purchases</h2>
-    <p>InkCore is free to use with a limit on the number of saved scores, and a one-time purchase removes the limit. Purchases are made and processed by Google Play. We never see your payment details; Google tells the app only whether you own the unlock. The app keeps a single unlocked/locked marker (a small file with a yes/no value and a time) on your device and asks Google Play again whenever the app starts or resumes.</p>
+    <p>The Windows and Linux versions are free with no limit and have no purchases; this section is about the Android app.</p>
+    <p>On Android, InkCore is free to use with a limit on the number of saved scores, and a one-time purchase removes the limit. Purchases are made and processed by Google Play. We never see your payment details; Google tells the app only whether you own the unlock. The app keeps a single unlocked/locked marker (a small file with a yes/no value and a time) on your device and asks Google Play again whenever the app starts or resumes.</p>
     <p>The component Google provides to the app for this (the Google Play Billing Library) communicates with Google Play and may also send technical information about how purchases are working, and about your device, to Google. That information goes to Google, not to us, and is covered by Google&rsquo;s privacy policy. We do not control it and we do not receive it. It needs the Android permissions to check that you are online and to use Google Play billing.</p>
 
-    <h2 id="backup">Android backup</h2>
+    <h2 id="backup">Backups</h2>
     <p>Android has its own backup feature. If it is turned on in your device settings, Android may copy the app&rsquo;s private data, which can include your scores, setlists, handwriting samples, saved recordings, settings and the marker that records your purchase, to the private backup area of your Google account. InkCore asks Android to leave out its instrument sound files (they come with the app), its diagnostic and crash logs, the charts a sharing device sent to it as a reader (see <a href="#reader-charts">&ldquo;Charts a reader keeps&rdquo;</a>), and what it keeps in Android&rsquo;s encrypted storage (the Wi-Fi sync key, the list of trusted devices and the Dropbox sign-in key). Google describes this backup as end-to-end encrypted on devices running Android 9 or later when a screen lock is set. This is done by Android and Google, not by the InkCore app, and we cannot see the backup. You control it in your device&rsquo;s backup settings.</p>
+    <p>On Windows and Linux, InkCore does not back up its data anywhere. Backup software you use yourself may copy InkCore&rsquo;s data folder like any other files.</p>
 
     <h2 id="notdo">What InkCore does not do</h2>
     <ul>
       <li>It has no InkCore accounts. The only sign-ins are the optional Google or Dropbox sign-in for cloud sync, and they go to Google or Dropbox, not to us. It does not ask for your name, phone number or contacts.</li>
       <li>It shows no ads and contains no advertising software.</li>
       <li>It contains no analytics, tracking or crash-reporting software of ours.</li>
-      <li>It does not use your location, camera or contacts, and it does not request storage permissions. It reads and writes only the files you choose.</li>
+      <li>It does not use your location, camera or contacts. On Android it does not request storage permissions. It reads and writes only its own data and the files you choose.</li>
       <li>We do not sell or share your data, because we do not have it.</li>
     </ul>
 
-    <h2 id="permissions">Android permissions</h2>
+    <h2 id="permissions">Permissions</h2>
+    <h3>Android</h3>
     <div class="table-scroll">
       <table>
         <thead>
@@ -149,13 +154,41 @@
         </tbody>
       </table>
     </div>
+    <h3>Windows (Microsoft Store)</h3>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th scope="col">Capability</th><th scope="col">Why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Private networks (client and server)</td><td>Wi-Fi sync between your own devices: InkCore finds your other devices and accepts their connection on your local network.</td></tr>
+          <tr><td>Microphone</td><td>Only for &ldquo;Record or sing a melody&rdquo;. Windows asks the first time you record.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Linux (Snap Store)</h3>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th scope="col">Permission</th><th scope="col">Why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Network, network listening</td><td>Wi-Fi sync between your own devices. InkCore does not contact a server of ours.</td></tr>
+          <tr><td>Home folder, removable media</td><td>Opening and saving the files you choose in the file dialog, including on USB drives (removable media must be connected by you).</td></tr>
+          <tr><td>Audio playback, audio record</td><td>Playing scores; &ldquo;Record or sing a melody&rdquo; (audio record must be connected by you).</td></tr>
+          <tr><td>Printing</td><td>The print dialog.</td></tr>
+          <tr><td>Password manager service</td><td>Keeping the Wi-Fi sync key and trusted devices in your desktop&rsquo;s keyring.</td></tr>
+          <tr><td>Desktop, display and graphics</td><td>Showing the InkCore window. Every desktop snap has these.</td></tr>
+        </tbody>
+      </table>
+    </div>
 
     <h2 id="children">Children</h2>
     <p>InkCore is intended for people aged 13 and over and is not directed at children under 13. The app has no InkCore accounts and sends nothing about its users to us, so we do not knowingly collect personal information from anyone, including children. If you believe a child under 13 has sent us information, for example in an email, contact us at <a href="mailto:dan@mezyn.ski">dan@mezyn.ski</a> and we will delete it.</p>
 
     <h2 id="choices">Your choices and deleting your data</h2>
     <ul>
-      <li>Your data is on your device, so you can delete it there: delete scores in the app, use &ldquo;Delete samples&rdquo; in the pen settings, or clear the app&rsquo;s storage in Android settings.</li>
+      <li>Your data is on your device, so you can delete it there: delete scores in the app, use &ldquo;Delete samples&rdquo; in the pen settings, or clear the app&rsquo;s storage in Android settings. On Windows, uninstalling InkCore deletes its data folder. On Linux, <code>snap remove inkcore</code> deletes InkCore&rsquo;s data, but the snap system keeps an automatic snapshot of it for 31 days in case you reinstall; <code>snap remove --purge inkcore</code> removes it without a snapshot, and <code>snap forget</code> deletes a saved snapshot.</li>
       <li>Charts you received as a reader are deleted when the sharing device shares a different set. To delete them sooner, clear InkCore&rsquo;s storage in Android settings or uninstall the app (this also deletes your own library). Scores you kept with &ldquo;Keep in library&rdquo; are part of your library and are deleted like any other score.</li>
       <li>If you use Google Drive sync, copies of your library are also in the &ldquo;InkCore&rdquo; folder in your Google Drive. Delete that folder in Google Drive to remove them, and remove InkCore&rsquo;s access in your Google Account (see <a href="#drive">&ldquo;Google Drive sync&rdquo;</a>). Uninstalling InkCore does not remove files from your Drive.</li>
       <li>If you use Dropbox sync, copies of your library are also in the Apps &rsaquo; InkCore folder in your Dropbox. Delete that folder in Dropbox to remove them, and disconnect InkCore in your Dropbox settings (see <a href="#dropbox">&ldquo;Dropbox sync&rdquo;</a>). Uninstalling InkCore does not remove files from your Dropbox.</li>
@@ -167,7 +200,7 @@
     <p>We do not hold app data about you. If you contact us, we keep your message and any file you attached only as long as needed to answer you and fix the problem, and delete it on request.</p>
 
     <h2 id="changes">Changes to this policy</h2>
-    <p>When this policy changes, the effective date at the top of this page changes with it. If a change affects what happens to your data (for example, if the app ever starts sending data off your device), we will say so in the Google Play release notes for that version and, where practical, inside the app before it takes effect.</p>
+    <p>When this policy changes, the effective date at the top of this page changes with it. If a change affects what happens to your data (for example, if the app ever starts sending data off your device), we will say so in the release notes for that version in the store you installed InkCore from and, where practical, inside the app before it takes effect.</p>
 
     <h2 id="contact">Contact</h2>
     <p>Daniel Mezynski<br>Email: <a href="mailto:dan@mezyn.ski">dan@mezyn.ski</a></p>
